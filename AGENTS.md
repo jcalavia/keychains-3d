@@ -1,7 +1,6 @@
 # keychains-3d — AGENTS.md
 
 Repo-specific rules and design decisions for the personalized keychain generator.
-Applies on top of the parent [`/Users/jcalavia/Development/Github/3d-design/AGENTS.md`](../AGENTS.md) conventions.
 
 ## Purpose
 
